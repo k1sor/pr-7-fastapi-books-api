@@ -1,4 +1,4 @@
-# Практическая работа № 8. FastAPI
+# Практическая работа № 7. FastAPI
 
 API для работы с книгами на FastAPI. Данные хранятся в файле `src/fastapiprac/data.json`.
 
